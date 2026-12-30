@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+wifi_respaldo_*.txt
+*.xml
+.vscode/
+.idea/
